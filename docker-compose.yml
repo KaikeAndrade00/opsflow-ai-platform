@@ -1,0 +1,16 @@
+﻿services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: opsflow_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: opsflow_user
+      POSTGRES_PASSWORD: opsflow_password
+      POSTGRES_DB: opsflow_db
+    ports:
+      - "5434:5432"
+    volumes:
+      - opsflow_pgdata:/var/lib/postgresql/data
+
+volumes:
+  opsflow_pgdata:

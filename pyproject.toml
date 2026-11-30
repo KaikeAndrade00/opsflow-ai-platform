@@ -1,0 +1,29 @@
+[project]
+name = "opsflow-ai-platform"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "KaikeAndrade", email = "kaike_al2@hotmail.com.br" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+opsflow-ai-platform = "opsflow_ai_platform:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP"]
