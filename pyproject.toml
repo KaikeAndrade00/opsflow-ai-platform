@@ -7,7 +7,11 @@ authors = [
     { name = "KaikeAndrade", email = "kaike_al2@hotmail.com.br" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "psycopg[binary]>=3.3.9",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
 
 [project.scripts]
 opsflow-ai-platform = "opsflow_ai_platform:main"
@@ -27,3 +31,6 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "W", "F", "I", "B", "UP"]
+
+[tool.uv]
+package = false
